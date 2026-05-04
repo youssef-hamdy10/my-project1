@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="m2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a2fbd"/>
+      <stop offset="100%" stop-color="#aa367c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="45" fill="url(#m2)" opacity="0.8"/>
+  <text x="50" y="58" text-anchor="middle" font-size="30" fill="white">🎨</text>
+</svg>
