@@ -1,25 +1,25 @@
 {
   "files": {
-    "main.css": "/repo-name/static/css/main.0e68aa26.css",
-    "main.js": "/repo-name/static/js/main.e9fa8d92.js",
-    "static/media/revicons.eot": "/repo-name/static/media/revicons.a77de540a38981833f9e.eot",
-    "static/media/revicons.ttf": "/repo-name/static/media/revicons.57fd05d4ae650374c8de.ttf",
-    "static/media/revicons.woff": "/repo-name/static/media/revicons.e8746a624ed098489406.woff",
-    "static/media/nav-icon2.svg": "/repo-name/static/media/nav-icon2.18e6a0336ec01cf6e24c72aa80568751.svg",
-    "static/media/contact-img.svg": "/repo-name/static/media/contact-img.b8ca1e84319c3809794ff15ce0967160.svg",
-    "static/media/header-img.svg": "/repo-name/static/media/header-img.f1844e7ab4a7119f02d6fed80d6689d5.svg",
-    "index.html": "/repo-name/index.html",
-    "static/media/meter3.svg": "/repo-name/static/media/meter3.e5fdbb72069079d42b3e6783f27e20d8.svg",
-    "static/media/meter1.svg": "/repo-name/static/media/meter1.4a35bac8f2da59fc90f4ef2030fe0235.svg",
-    "static/media/meter2.svg": "/repo-name/static/media/meter2.f7b1d35eb891a1cc70540de0caa155ed.svg",
-    "static/media/nav-icon1.svg": "/repo-name/static/media/nav-icon1.3269434b5c899dcea0ba600bfcbe1496.svg",
-    "static/media/nav-icon3.svg": "/repo-name/static/media/nav-icon3.90fd5674eaf35d9f83286978d88ed6f7.svg",
-    "static/media/logo.svg": "/repo-name/static/media/logo.29c9ffe6bcc71941bce5387e569571b1.svg",
-    "main.0e68aa26.css.map": "/repo-name/static/css/main.0e68aa26.css.map",
-    "main.e9fa8d92.js.map": "/repo-name/static/js/main.e9fa8d92.js.map"
+    "main.css": "./static/css/main.7a7ae90f.css",
+    "main.js": "./static/js/main.99cfc272.js",
+    "static/media/revicons.eot": "./static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "./static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/revicons.woff": "./static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/nav-icon2.svg": "./static/media/nav-icon2.18e6a0336ec01cf6e24c72aa80568751.svg",
+    "static/media/contact-img.svg": "./static/media/contact-img.b8ca1e84319c3809794ff15ce0967160.svg",
+    "static/media/header-img.svg": "./static/media/header-img.f1844e7ab4a7119f02d6fed80d6689d5.svg",
+    "index.html": "./index.html",
+    "static/media/meter3.svg": "./static/media/meter3.e5fdbb72069079d42b3e6783f27e20d8.svg",
+    "static/media/meter1.svg": "./static/media/meter1.4a35bac8f2da59fc90f4ef2030fe0235.svg",
+    "static/media/meter2.svg": "./static/media/meter2.f7b1d35eb891a1cc70540de0caa155ed.svg",
+    "static/media/nav-icon1.svg": "./static/media/nav-icon1.3269434b5c899dcea0ba600bfcbe1496.svg",
+    "static/media/nav-icon3.svg": "./static/media/nav-icon3.90fd5674eaf35d9f83286978d88ed6f7.svg",
+    "static/media/logo.svg": "./static/media/logo.29c9ffe6bcc71941bce5387e569571b1.svg",
+    "main.7a7ae90f.css.map": "./static/css/main.7a7ae90f.css.map",
+    "main.99cfc272.js.map": "./static/js/main.99cfc272.js.map"
   },
   "entrypoints": [
-    "static/css/main.0e68aa26.css",
-    "static/js/main.e9fa8d92.js"
+    "static/css/main.7a7ae90f.css",
+    "static/js/main.99cfc272.js"
   ]
 }
